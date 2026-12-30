@@ -1,1 +1,348 @@
-__READ_FROM_DISK__
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Joseph Onah — Designs, social posts and short videos for small businesses</title>
+<meta name="description" content="Joseph Onah is a young creative in Abuja, Nigeria. He makes designs, social media posts and short videos for small businesses.">
+<meta name="theme-color" content="#f1ece2">
+<meta property="og:title" content="Joseph Onah — Creative in Abuja">
+<meta property="og:description" content="Designs, social media posts and short videos for small businesses.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2316150f'/%3E%3Ctext x='32' y='43' font-family='Arial,sans-serif' font-weight='800' font-size='30' fill='%23f1ece2' text-anchor='middle'%3EJO%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --cream:#f1ece2;
+    --cream-deep:#e7e1d5;
+    --ink:#16150f;
+    --ink-soft:#4a4840;
+    --white:#ffffff;
+    --line:#cfc9bc;
+    --pad:clamp(20px, 5vw, 64px);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  body{
+    background:var(--cream);
+    color:var(--ink);
+    font-family:"Archivo", "Helvetica Neue", Arial, sans-serif;
+    font-stretch:100%;
+    line-height:1.45;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  a{color:inherit}
+  a:focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:4px}
+  .dark a:focus-visible{outline-color:var(--cream)}
+
+  .wrap{width:100%;max-width:1180px;margin:0 auto;padding-left:var(--pad);padding-right:var(--pad)}
+
+  /* top bar */
+  .bar{
+    display:flex;align-items:center;justify-content:space-between;gap:16px;
+    padding-top:22px;padding-bottom:22px;
+    font-size:0.9rem;font-weight:600;
+  }
+  .bar .place{display:inline-flex;align-items:center;gap:8px}
+  .bar .dot{width:8px;height:8px;border-radius:50%;background:var(--ink);flex:none}
+  .bar a{text-decoration:none;border-bottom:1.5px solid var(--ink);padding-bottom:1px}
+
+  /* hero */
+  .hero{padding-top:clamp(28px, 7vw, 88px);padding-bottom:clamp(36px, 6vw, 72px)}
+  .hero h1{
+    font-weight:900;
+    font-stretch:125%;
+    font-size:clamp(2.9rem, 16.4vw, 12.5rem);
+    line-height:0.86;
+    letter-spacing:-0.035em;
+    text-transform:uppercase;
+    margin-left:-0.03em;
+  }
+  .hero h1 span{display:block}
+  .hero h1 .second{
+    display:flex;align-items:baseline;gap:0.14em;flex-wrap:wrap;
+  }
+  .hero h1 .mark{
+    display:inline-block;
+    width:0.42em;height:0.42em;
+    border-radius:50%;
+    background:var(--ink);
+    flex:none;
+    align-self:flex-end;
+    margin-bottom:0.08em;
+  }
+  .hero-bottom{
+    display:grid;
+    grid-template-columns:minmax(0,1fr);
+    gap:22px;
+    margin-top:clamp(26px, 4vw, 48px);
+    padding-top:22px;
+    border-top:1.5px solid var(--ink);
+  }
+  .hero-bottom p{
+    font-size:clamp(1.15rem, 2.3vw, 1.55rem);
+    line-height:1.35;
+    font-weight:500;
+    max-width:34ch;
+    text-wrap:balance;
+  }
+  .hero-bottom p strong{font-weight:800}
+  .hero-note{
+    font-size:0.95rem;color:var(--ink-soft);font-weight:500;
+    max-width:30ch;
+  }
+  @media (min-width:760px){
+    .hero-bottom{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);align-items:end;gap:40px}
+    .hero-note{justify-self:end;text-align:right}
+  }
+
+  /* section heads */
+  .section{padding-top:clamp(48px, 8vw, 104px);padding-bottom:clamp(48px, 8vw, 104px)}
+  .kicker{
+    font-size:0.85rem;font-weight:700;letter-spacing:0.04em;
+    display:flex;align-items:center;gap:10px;margin-bottom:18px;
+  }
+  .kicker::before{content:"";width:26px;height:2px;background:var(--ink);flex:none}
+  .section h2{
+    font-weight:800;
+    font-stretch:112%;
+    font-size:clamp(2rem, 6.2vw, 4.2rem);
+    line-height:0.98;
+    letter-spacing:-0.025em;
+    max-width:15ch;
+    text-wrap:balance;
+  }
+
+  /* services */
+  .services{background:var(--white);border-top:1.5px solid var(--ink)}
+  .service-list{
+    margin-top:clamp(30px, 5vw, 56px);
+    border-top:1.5px solid var(--ink);
+  }
+  .service{
+    display:grid;
+    grid-template-columns:minmax(0,1fr);
+    gap:8px;
+    padding:24px 0;
+    border-bottom:1.5px solid var(--ink);
+  }
+  .service h3{
+    font-weight:800;
+    font-stretch:112%;
+    font-size:clamp(1.45rem, 4.2vw, 2.5rem);
+    line-height:1.02;
+    letter-spacing:-0.02em;
+  }
+  .service p{
+    color:var(--ink-soft);
+    font-size:1.02rem;
+    max-width:42ch;
+    font-weight:450;
+  }
+  .service .tag{
+    justify-self:start;
+    font-size:0.78rem;font-weight:700;
+    background:var(--cream);
+    border:1.5px solid var(--ink);
+    border-radius:999px;
+    padding:4px 12px;
+    white-space:nowrap;
+  }
+  @media (min-width:760px){
+    .service{
+      grid-template-columns:minmax(0,1.1fr) minmax(0,1fr) auto;
+      align-items:center;
+      gap:32px;
+      padding:34px 0;
+    }
+    .service p{font-size:1.08rem}
+  }
+
+  /* samples */
+  .samples{background:var(--cream)}
+  .samples-box{
+    margin-top:clamp(28px, 4vw, 48px);
+    background:var(--cream-deep);
+    border-radius:26px;
+    padding:clamp(26px, 5vw, 56px);
+    display:grid;
+    grid-template-columns:minmax(0,1fr);
+    gap:18px;
+  }
+  .samples-box .big{
+    font-weight:800;
+    font-stretch:112%;
+    font-size:clamp(1.6rem, 4.6vw, 3rem);
+    line-height:1.02;
+    letter-spacing:-0.02em;
+    max-width:16ch;
+  }
+  .samples-box p{font-size:1.05rem;color:var(--ink-soft);max-width:46ch}
+  .samples-box p a{color:var(--ink);font-weight:700;text-decoration:none;border-bottom:1.5px solid var(--ink)}
+  @media (min-width:760px){
+    .samples-box{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);align-items:end;gap:40px}
+  }
+
+  /* contact */
+  .contact{background:var(--ink);color:var(--cream);border-radius:32px 32px 0 0;margin-top:clamp(8px, 2vw, 24px)}
+  .contact .kicker::before{background:var(--cream)}
+  .contact h2{max-width:13ch}
+  .contact .lead{
+    margin-top:20px;font-size:clamp(1.05rem, 2vw, 1.25rem);
+    color:#cfc9bc;max-width:44ch;font-weight:450;
+  }
+  .actions{
+    margin-top:clamp(28px, 5vw, 48px);
+    display:grid;
+    grid-template-columns:minmax(0,1fr);
+    gap:12px;
+  }
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:10px;
+    min-height:58px;padding:14px 24px;
+    border-radius:999px;
+    font-weight:700;font-size:1.05rem;
+    text-decoration:none;
+    border:1.5px solid var(--cream);
+    transition:background .18s ease, color .18s ease, transform .18s ease;
+    text-align:center;
+  }
+  .btn svg{width:22px;height:22px;flex:none}
+  .btn:hover{transform:translateY(-2px)}
+  .btn-wa{background:var(--cream);color:var(--ink)}
+  .btn-wa:hover{background:var(--white);border-color:var(--white)}
+  .btn-ig{background:transparent;color:var(--cream)}
+  .btn-ig:hover{background:var(--cream);color:var(--ink)}
+  @media (min-width:560px){
+    .actions{grid-template-columns:auto auto;justify-content:start;gap:14px}
+    .btn{padding:16px 34px}
+  }
+  .number{
+    margin-top:22px;
+    display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;
+    font-size:1rem;color:#cfc9bc;
+  }
+  .number a{
+    color:var(--cream);font-weight:800;font-size:clamp(1.5rem, 4.4vw, 2.3rem);
+    letter-spacing:-0.01em;text-decoration:none;
+    border-bottom:2px solid #5a574d;padding-bottom:2px;
+  }
+  .number a:hover{border-color:var(--cream)}
+  .number .alt{font-size:0.9rem;color:#a8a396}
+
+  .foot{
+    background:var(--ink);color:#a8a396;
+    padding-top:8px;padding-bottom:28px;
+    font-size:0.85rem;
+  }
+  .foot .row{
+    display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 20px;
+    border-top:1px solid #34322a;padding-top:20px;
+  }
+  .foot strong{color:var(--cream);font-weight:700}
+
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto}
+    .btn{transition:none}
+    .btn:hover{transform:none}
+  }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <header class="bar">
+    <span class="place"><span class="dot" aria-hidden="true"></span>Abuja, Nigeria</span>
+    <a href="#contact">Get in touch</a>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="name">
+      <h1 id="name">
+        <span>Joseph</span>
+        <span class="second"><span>Onah</span><span class="mark" aria-hidden="true"></span></span>
+      </h1>
+      <div class="hero-bottom">
+        <p><strong>Young creative in Abuja.</strong> I make designs, social media posts and short videos for small businesses.</p>
+        <p class="hero-note">Simple work, done well. Tell me what your business needs.</p>
+      </div>
+    </section>
+
+    <section class="section services" id="services" aria-labelledby="services-title">
+      <p class="kicker">Services</p>
+      <h2 id="services-title">What I can make for your business</h2>
+
+      <div class="service-list">
+        <article class="service">
+          <h3>Flyers and social media posts</h3>
+          <p>Clean designs for your offers, events, product launches and everyday posts.</p>
+          <span class="tag">Design</span>
+        </article>
+        <article class="service">
+          <h3>Short promo videos</h3>
+          <p>Short videos that show your product or service and hold attention on phones.</p>
+          <span class="tag">Video</span>
+        </article>
+        <article class="service">
+          <h3>Photo and video editing</h3>
+          <p>Clean cuts, better colour and a tidy finish for photos and clips you already have.</p>
+          <span class="tag">Editing</span>
+        </article>
+        <article class="service">
+          <h3>Other small jobs</h3>
+          <p>Open to other small work too: tweaking a design, resizing posts, fixing a clip. Ask me.</p>
+          <span class="tag">Open</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="section samples" id="samples" aria-labelledby="samples-title">
+      <p class="kicker">Work</p>
+      <h2 id="samples-title">Samples</h2>
+      <div class="samples-box">
+        <p class="big">Samples can be sent on request.</p>
+        <p>I do not have a public gallery here yet. Send me a message on <a href="https://wa.me/2349168450201" target="_blank" rel="noopener">WhatsApp</a> and tell me what you need. I will send samples that fit your job.</p>
+      </div>
+    </section>
+  </main>
+</div>
+
+<section class="section contact dark" id="contact" aria-labelledby="contact-title">
+  <div class="wrap">
+    <p class="kicker">Contact</p>
+    <h2 id="contact-title">Have a job in mind?</h2>
+    <p class="lead">Message me on WhatsApp or Instagram. Tell me what your business needs and when you need it.</p>
+
+    <div class="actions">
+      <a class="btn btn-wa" href="https://wa.me/2349168450201" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.5 14.98L2.05 22l5.14-1.45A9.9 9.9 0 1 0 12.04 2Zm0 18.1c-1.6 0-3.15-.43-4.5-1.24l-.32-.19-3.05.86.87-2.98-.21-.33a8.1 8.1 0 1 1 7.2 3.88Zm4.45-6.07c-.24-.12-1.44-.71-1.66-.79-.22-.08-.39-.12-.55.12-.16.24-.63.79-.77.95-.14.16-.28.18-.52.06-.24-.12-1.03-.38-1.96-1.21-.72-.65-1.21-1.44-1.35-1.68-.14-.24-.02-.37.1-.49.11-.11.24-.28.36-.42.12-.14.16-.24.24-.4.08-.16.04-.3-.02-.42-.06-.12-.55-1.32-.75-1.81-.2-.48-.4-.41-.55-.42h-.47c-.16 0-.42.06-.64.3-.22.24-.84.82-.84 2s.86 2.32.98 2.48c.12.16 1.69 2.58 4.1 3.62.57.25 1.02.4 1.37.5.58.19 1.1.16 1.51.1.46-.07 1.44-.59 1.64-1.16.2-.57.2-1.06.14-1.16-.06-.1-.22-.16-.46-.28Z"/></svg>
+        WhatsApp
+      </a>
+      <a class="btn btn-ig" href="https://instagram.com/jozeph484" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg>
+        Instagram
+      </a>
+    </div>
+
+    <p class="number">
+      <span>Call or WhatsApp:</span>
+      <a href="tel:+2349168450201">09168450201</a>
+      <span class="alt">Instagram: @jozeph484</span>
+    </p>
+  </div>
+
+  <footer class="foot">
+    <div class="wrap">
+      <div class="row">
+        <span><strong>Joseph Onah</strong> — Abuja, Nigeria</span>
+        <span>Designs, social posts and short videos</span>
+      </div>
+    </div>
+  </footer>
+</section>
+
+</body>
+</html>
